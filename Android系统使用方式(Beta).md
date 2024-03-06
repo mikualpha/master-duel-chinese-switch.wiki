@@ -20,8 +20,9 @@ sudo mkdir /data/data/jp.konami.masterduel/files/LocalData
 sudo mkdir /data/data/jp.konami.masterduel/files/LocalData/12345678
 sudo ln -s /data/data/jp.konami.masterduel/files/cache/0000 /data/data/jp.konami.masterduel/files/LocalData/12345678/0000
 
+vi index.py
 
-# 修改main参数:
+# 修改index.py __main__中main函数的参数:
 #    main(
 #        r"/data/data/jp.konami.masterduel/files",
 #        custom_trans=True,
