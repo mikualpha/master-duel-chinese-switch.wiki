@@ -38,7 +38,7 @@ sudo python index.py
 
 字体替换目前暂不支持。
 
-后续更新方式：更新后发现翻译被恢复后，打开`Termux`执行：
+后续更新方式：发现翻译因为更新被恢复后，打开`Termux`执行：
 ```
 cd master-duel-chinese-switch
 
