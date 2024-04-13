@@ -37,3 +37,12 @@ sudo python index.py
 ```
 
 字体替换目前暂不支持。
+
+后续更新方式：更新后发现翻译被恢复后，打开`Termux`执行：
+```
+cd master-duel-chinese-switch
+
+git pull  # 如果main.py有冲突，请选择用远程文件强制覆盖，再参考上面修改一次main.py中的参数
+
+sudo python index.py
+```
