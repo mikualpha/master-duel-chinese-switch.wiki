@@ -42,7 +42,7 @@ sudo python index.py
 ```
 cd master-duel-chinese-switch
 
-git pull  # 如果main.py有冲突，请选择用远程文件强制覆盖，再参考上面修改一次main.py中的参数
+git pull  # 如果index.py有冲突，请选择用远程文件强制覆盖，再参考上面修改一次index.py中的参数
 
 sudo python index.py
 ```
