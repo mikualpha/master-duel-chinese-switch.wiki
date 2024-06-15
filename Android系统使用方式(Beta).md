@@ -27,9 +27,10 @@ vi index.py
 #        r"/data/data/jp.konami.masterduel/files",
 #        custom_trans=True,
 #        custom_font=False,
+#        fix_missing_glyph=False,
 #        output_to_local=False,  # 是否仅输出到本地
-#        dev_mode=False,
 #        search_card_obj=False,
+#        dev_mode=False,
 #    )
 
 # 执行
