@@ -23,15 +23,16 @@ sudo ln -s /data/data/jp.konami.masterduel/files/cache/0000 /data/data/jp.konami
 vi index.py
 
 # 修改index.py __main__中main函数的参数:
-#    main(
-#        r"/data/data/jp.konami.masterduel/files",
-#        custom_trans=True,
+    main(
+        r"/data/data/jp.konami.masterduel/files",
+        custom_trans=True,
+# 把以下这些选项全部删掉或注释掉
 #        custom_font=False,
 #        fix_missing_glyph=False,
 #        output_to_local=False,  # 是否仅输出到本地
 #        search_card_obj=False,
 #        dev_mode=False,
-#    )
+    )
 
 # 执行
 sudo python index.py
