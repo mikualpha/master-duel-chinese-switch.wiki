@@ -10,10 +10,11 @@ Android系统可借助`Termux`终端（见[Google Play](https://play.google.com/
 # 安装环境
 pkg update -y
 pkg install -y python3 git libjpeg-turbo tsu vim
-pip install setuptools UnityPy tqdm requests # --proxy http://127.0.0.1:8080
 
 git clone https://github.com/mikualpha/master-duel-chinese-switch
 cd master-duel-chinese-switch
+
+pip install -r requirements.txt # --proxy http://127.0.0.1:8080
 
 # 制作一个类似PC的目录结构(需要root权限)
 sudo mkdir /data/data/jp.konami.masterduel/files/LocalData
